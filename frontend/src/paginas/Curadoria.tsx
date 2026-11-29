@@ -24,7 +24,7 @@ export default function Curadoria() {
       {!fila ? (
         <Carregando />
       ) : fila.length === 0 ? (
-        <p className="vazio">Nenhuma proposta pendente. 🎉</p>
+        <p className="vazio">Nenhuma proposta pendente.</p>
       ) : (
         <ul className="lista-fila">
           {fila.map((p) => {
