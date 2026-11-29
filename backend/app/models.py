@@ -1,4 +1,4 @@
-"""Modelo de domínio (diagrama de classes do relatório, com os ajustes de docs/decisoes.md)."""
+"""Modelo de domínio (diagrama de classes do relatório)."""
 
 import enum
 import unicodedata
