@@ -1,4 +1,8 @@
-"""Os testes usam SQLite em arquivo temporário; o código é o mesmo que roda no Postgres."""
+"""Os testes usam SQLite em arquivo temporário; o código é o mesmo que roda no Postgres.
+
+Para rodar contra um Postgres, defina PG_TESTE com a URL de um banco DESCARTÁVEL
+(as tabelas são apagadas e recriadas a cada teste).
+"""
 
 import os
 import subprocess
@@ -6,7 +10,7 @@ import tempfile
 from pathlib import Path
 
 _TMP = Path(tempfile.mkdtemp(prefix="libras-testes-"))
-os.environ["DATABASE_URL"] = f"sqlite:///{(_TMP / 'teste.db').as_posix()}"
+os.environ["DATABASE_URL"] = os.environ.get("PG_TESTE") or f"sqlite:///{(_TMP / 'teste.db').as_posix()}"
 os.environ["MEDIA_DIR"] = str(_TMP / "media")
 
 import imageio_ffmpeg  # noqa: E402

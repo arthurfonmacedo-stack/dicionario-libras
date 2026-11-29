@@ -80,7 +80,16 @@ cd backend
 .venv\Scripts\python -m pytest
 ```
 
-São 17 testes de API. Eles usam SQLite em arquivo temporário e geram um vídeo de teste com o ffmpeg. Cobrem:
+São 17 testes de API. Por padrão eles usam SQLite em arquivo temporário e geram um vídeo de teste com o ffmpeg.
+Para rodar contra o Postgres, aponte a variável `PG_TESTE` para um banco **descartável** (as tabelas são apagadas a
+cada teste), nunca para o `dicionario_libras`:
+
+```powershell
+$env:PG_TESTE = "postgresql+psycopg://postgres:postgres@localhost:5433/dicionario_libras_teste"
+.venv\Scripts\python -m pytest
+```
+
+Os testes cobrem:
 
 - busca e filtros;
 - homônimos e variações;
