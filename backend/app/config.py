@@ -8,7 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=BASE_DIR / ".env", extra="ignore")
 
-    # Postgres local na porta 5433 (a 5432 já é usada por outro banco no notebook).
+    # Postgres local na porta 5433, para não conflitar com outro Postgres na 5432.
     database_url: str = "postgresql+psycopg://postgres:postgres@localhost:5433/dicionario_libras"
     secret_key: str = "troque-esta-chave-em-producao"
     token_horas: int = 12
