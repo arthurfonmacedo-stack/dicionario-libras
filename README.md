@@ -147,5 +147,4 @@ Fora do protótipo por enquanto:
 - formulário público de revogação e remoção (RF12);
 - migrações com Alembic. Hoje as tabelas são criadas pelo `seed.py`.
 
-As decisões de modelagem estão em [docs/decisoes.md](docs/decisoes.md). A revisão do relatório está em
-[docs/revisao-relatorio.md](docs/revisao-relatorio.md).
+As decisões de modelagem estão em [docs/decisoes.md](docs/decisoes.md).
