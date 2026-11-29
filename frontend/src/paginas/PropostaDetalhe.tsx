@@ -56,7 +56,7 @@ export default function PropostaDetalhe() {
         <SeloStatus status={proposta.status} />
       </div>
       {enviada && proposta.status === "PENDENTE" && (
-        <Aviso tipo="sucesso">Proposta enviada. Os curadores foram avisados e você receberá uma notificação quando ela for avaliada.</Aviso>
+        <Aviso tipo="sucesso">Proposta enviada! Os curadores foram avisados e você receberá uma notificação quando ela for avaliada.</Aviso>
       )}
       {proposta.status === "APROVADA" && proposta.sinal_publicado_verbete_id && (
         <Aviso tipo="sucesso">
