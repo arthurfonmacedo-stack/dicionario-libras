@@ -146,5 +146,4 @@ Fora do protótipo por enquanto:
 - telas de administração de papéis e listas auxiliares (RF13 e RF18). Esses dados vêm do seed;
 - formulário público de revogação e remoção (RF12);
 - migrações com Alembic. Hoje as tabelas são criadas pelo `seed.py`.
-
-As decisões de modelagem estão em [docs/decisoes.md](docs/decisoes.md).
+- 
