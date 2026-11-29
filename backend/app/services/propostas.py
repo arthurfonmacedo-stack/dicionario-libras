@@ -1,4 +1,4 @@
-"""Fluxo de proposta e aprovação (caso de uso 2.7 e Quadro 6, com os ajustes de docs/decisoes.md).
+"""Fluxo de proposta e aprovação (caso de uso 2.7 e Quadro 6).
 
 Estados:
     RASCUNHO --enviar--> PENDENTE --aprovar--> APROVADA (sinal publicado)
