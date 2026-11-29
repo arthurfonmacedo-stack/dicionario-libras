@@ -9,7 +9,7 @@ Estados:
 
 from datetime import datetime, timezone
 
-from sqlalchemy import func, select
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from ..config import settings
@@ -323,9 +323,3 @@ def avaliar(
     notificador.notificar_colaborador(db, proposta)
     db.commit()
     return proposta
-
-
-def contar_pendentes(db: Session) -> int:
-    return db.scalar(
-        select(func.count()).select_from(Proposta).where(Proposta.status == StatusProposta.PENDENTE)
-    ) or 0
