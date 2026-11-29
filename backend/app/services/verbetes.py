@@ -8,8 +8,6 @@ from ..models import Sinal, Usuario, Verbete, normalizar
 from ..schemas import SinalEdicao, VerbeteEdicao
 from . import historico, midia
 
-CAMPOS_BUSCA = ("palavra", "acepcao", "exemplo")
-
 
 def buscar(
     db: Session,
