@@ -140,6 +140,7 @@ RASCUNHO ──enviar──▶ PENDENTE ──aprovar──▶ APROVADA (sinal p
 | RF10 autenticação por papel | JWT + `deps.py` |
 | RF14 player com pausa, repetição e velocidade | componente `PlayerSinal` |
 | RF15 e RF16 acompanhar e corrigir propostas | "Minhas propostas" |
+| RF19 cadastro de colaborador | `POST /api/auth/cadastro` · "Quero colaborar" |
 
 Fora do protótipo por enquanto:
 
