@@ -13,5 +13,4 @@ frontend/dist/
 # Sistema
 .DS_Store
 Thumbs.db
-.pytest_cache/
 *.tsbuildinfo
